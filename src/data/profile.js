@@ -64,7 +64,7 @@ export const profile = {
       tech: ["React", "Spring Boot", "MySQL"],
       image: "/assets/projects/AgriFlux.png", // add a screenshot here
       github: "https://github.com/Krushnalmahajan/AgriFlux",
-      // demo: "---",
+       demo: "https://agriflux-frontend.onrender.com",
     },
     {
       name: "News Website",
