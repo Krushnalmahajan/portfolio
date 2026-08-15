@@ -15,7 +15,7 @@ export const profile = {
   photo: "/assets/photo.jpg",
 
   // Put your resume PDF at public/assets/resume.pdfss
-  resumeUrl: "/assets/resume.pdf",
+  resumeUrl: "/assets/Krushnal_resume.pdf",
 
   about: {
     intro:
